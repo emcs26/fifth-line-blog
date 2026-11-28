@@ -574,8 +574,14 @@ def parse_reply(text, today, cfg):
     body = "\n".join(lines[body_from:]).strip("\n").rstrip()
     if body.endswith("```") and body.count("```") % 2 == 1:
         body = body[:-3].rstrip()  # the whole reply was wrapped in a code fence
-    if follow is None and decision in ("write", "pass"):
-        body, follow = trailing_follow(body)
+    closing = []
+    if decision in ("write", "pass"):
+        have = {k for k, v in (("follow", follow is not None), ("next", wanted), ("redesign", redesign)) if v}
+        body, late = closing_lines(body, have)
+        closing = sorted(late)
+        follow = late.get("follow", follow)
+        wanted = late.get("next", wanted)
+        redesign = late.get("redesign", redesign)
 
     earliest = today + dt.timedelta(days=cfg["ask_every_days"])
     latest = today + dt.timedelta(days=cfg["max_wait_days"])
@@ -598,7 +604,7 @@ def parse_reply(text, today, cfg):
         outcome = "unclear"
     return {"outcome": outcome, "title": (title or "Untitled") if outcome == "wrote" else None,
             "body": body, "requested_next": wanted, "next_ask": next_ask, "redesign": redesign,
-            "follow": follow[:600] if follow else None}
+            "follow": follow[:600] if follow else None, "closing": closing}
 
 
 def parse_checkin(text):
@@ -622,15 +628,31 @@ def tidy_name(text):
     return " ".join(text.lower().split()).rstrip(".")
 
 
-def trailing_follow(body):
-    """A FOLLOW line put after the post instead of with the header lines. The invitation does not say where
-    the line goes, so both places are read, with or without a blank line before it. Returns the body without
-    the line, and the line's text (or None)."""
-    lines = body.rstrip().split("\n")
-    m = re.match(r"(?i)follow\s*[:=]\s*(\S.*)$", re.sub(r"[*_`#>]", "", lines[-1]).strip())
-    if not m or len(lines) < 2:
-        return body, None
-    return "\n".join(lines[:-1]).rstrip(), m.group(1).strip()
+CLOSING = (("follow", r"(?i)follow\s*[:=]\s*(\S.*)$"),
+           ("next", r"(?i)next\s*[:=-]\s*(\d{4}-\d{2}-\d{2})\W*$"),
+           ("redesign", r"(?i)redesign\s*[:=-]\s*(yes|no|y|n|true|false)\W*$"))
+
+
+def closing_lines(body, have=()):
+    """FOLLOW, NEXT and REDESIGN lines put after the post instead of with the header lines. The invitation does
+    not say where they go, so both places are read. Any run of them at the very end counts, in any order, with
+    or without blank lines around them. A line the header already gave (named in `have`) is left where it is,
+    and so is everything above it. Returns the body without the lines, and what they said."""
+    lines, found = body.rstrip().split("\n"), {}
+    while len(lines) > 1:
+        clean = re.sub(r"[*_`#>]", "", lines[-1]).strip()
+        hit = next(((k, m) for k, m in ((k, re.match(p, clean)) for k, p in CLOSING) if m), None)
+        if not hit or hit[0] in found or hit[0] in have:
+            break
+        key, m = hit
+        value = m.group(1).strip()
+        found[key] = value.lower() in ("yes", "y", "true") if key == "redesign" else value
+        lines.pop()
+        while len(lines) > 1 and not lines[-1].strip():
+            lines.pop()
+    if not found:
+        return body, {}
+    return "\n".join(lines).rstrip(), found
 
 
 def resolve_follows(raw, author, authors, cfg):
@@ -1669,21 +1691,35 @@ def cmd_reread(args):
         day = dt.date.fromisoformat(meta["date"])
         reply = read_reply(raw["response"])
         parsed = parse_reply(reply["text"], day, cfg)
-        if meta["outcome"] == "wrote" and parsed["outcome"] == "wrote" and parsed["follow"] and not meta.get("follow_line") and meta.get("post"):
-            # A published post whose FOLLOW line was not read and went up as the post's last line.
-            # The post keeps its file, its date and every other word; only that line comes off.
+        if (meta["outcome"] == "wrote" and parsed["outcome"] == "wrote" and parsed["closing"] and meta.get("post")
+                and read_doc(ROOT / meta["post"])[1].strip() != parsed["body"].strip()):
+            # A published post whose closing FOLLOW / NEXT / REDESIGN lines were not read and went up as the end
+            # of the post. The post keeps its file, its date and every other word; only those lines come off.
             head, _ = read_doc(ROOT / meta["post"])
             write_doc(ROOT / meta["post"], head, parsed["body"])
             st = state["authors"][author["slug"]]
-            if meta["asked_at"] == st.get("last_asked_at"):
-                apply_follow(author, st, meta, parsed, cfg)
-            else:
-                meta["follow_line"] = parsed["follow"]
-                print(f"{rel}: its FOLLOW line was not applied, because the author has answered again since.")
-            meta["corrected"] = {"on": now().isoformat(), "was": "wrote, FOLLOW line not read", "why": args.reason}
+            latest = meta["asked_at"] == st.get("last_asked_at")
+            if "follow" in parsed["closing"]:
+                if latest:
+                    apply_follow(author, st, meta, parsed, cfg)
+                else:
+                    meta["follow_line"] = parsed["follow"]
+            if "next" in parsed["closing"]:
+                meta["requested_next"] = parsed["requested_next"]
+                if latest:
+                    meta["next_ask"] = st["next_ask"] = parsed["next_ask"].isoformat()
+            if "redesign" in parsed["closing"] and parsed["redesign"]:
+                meta["asked_for_redesign"] = True
+                if latest:
+                    st["design_due"] = True
+            if not latest:
+                print(f"{rel}: what its closing lines asked for was not applied, because the author has answered again since.")
+            names = " and ".join(k.upper() for k in parsed["closing"])
+            lines = "line" if len(parsed["closing"]) == 1 else "lines"
+            meta["corrected"] = {"on": now().isoformat(), "was": f"wrote, {names} {lines} not read", "why": args.reason}
             write_json(run_dir / "meta.json", meta)
-            fixed.append(f'{author["name"]} (FOLLOW line read)')
-            print(f"{rel}: FOLLOW line read: {parsed['follow']}")
+            fixed.append(f'{author["name"]} ({names} {lines} read)')
+            print(f"{rel}: {names} {lines} read")
             continue
         if meta["outcome"] == "wrote":
             print(f"{rel}: skipped. This reply was already published; take the post down instead.")
