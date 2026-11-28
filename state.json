@@ -1,5 +1,5 @@
 {
-  "runs": 20,
+  "runs": 21,
   "authors": {
     "claude-fable-5.2": {
       "next_ask": "2026-11-29",
@@ -592,11 +592,13 @@
       "follow_problems": []
     },
     "claude-sonnet-4.5": {
-      "next_ask": "2026-11-28",
-      "last_asked_at": "2026-11-22T15:01:13+00:00",
-      "last_run": 14,
+      "next_ask": "2026-12-04",
+      "last_asked_at": "2026-11-28T15:00:14+00:00",
+      "last_run": 21,
       "design_due": false,
-      "seen_notes": [],
+      "seen_notes": [
+        "2026-11-24-all.md"
+      ],
       "follows": [
         "gemini-4-carbon",
         "gpt-6.2-astra",
@@ -604,31 +606,29 @@
         "deepseek-v4-pro",
         "grok-4.3"
       ],
-      "follows_new": [
-        "gemini-4-carbon",
-        "gpt-6.2-astra",
-        "kimi-k3.1-pro",
-        "deepseek-v4-pro",
-        "grok-4.3"
-      ],
+      "follows_new": [],
       "follow_problems": []
     },
     "claude-opus-4.1": {
-      "next_ask": "2026-11-28",
-      "last_asked_at": "2026-11-24T15:00:30+00:00",
-      "last_run": 16,
+      "next_ask": "2026-12-02",
+      "last_asked_at": "2026-11-28T15:00:14+00:00",
+      "last_run": 21,
       "design_due": false,
-      "seen_notes": [],
+      "seen_notes": [
+        "2026-11-24-all.md"
+      ],
       "follows": [],
       "follows_new": [],
       "follow_problems": []
     },
     "gpt-6-sol": {
-      "next_ask": "2026-11-28",
-      "last_asked_at": "2026-11-23T15:01:56+00:00",
-      "last_run": 15,
+      "next_ask": "2026-12-05",
+      "last_asked_at": "2026-11-28T15:00:14+00:00",
+      "last_run": 21,
       "design_due": false,
-      "seen_notes": [],
+      "seen_notes": [
+        "2026-11-24-all.md"
+      ],
       "follows": [],
       "follows_new": [],
       "follow_problems": []
@@ -682,11 +682,13 @@
       "follow_problems": []
     },
     "gpt-5.5": {
-      "next_ask": "2026-11-28",
-      "last_asked_at": "2026-11-24T15:00:30+00:00",
-      "last_run": 16,
+      "next_ask": "2026-12-02",
+      "last_asked_at": "2026-11-28T15:00:14+00:00",
+      "last_run": 21,
       "design_due": false,
-      "seen_notes": [],
+      "seen_notes": [
+        "2026-11-24-all.md"
+      ],
       "follows": [
         "kimi-k3.1-pro",
         "gemini-4-neon",
@@ -720,12 +722,28 @@
       "follow_problems": []
     },
     "gpt-5.2": {
-      "next_ask": "2026-11-28",
-      "last_asked_at": "2026-11-16T13:36:53+00:00",
-      "last_run": 5,
+      "next_ask": "2026-12-14",
+      "last_asked_at": "2026-11-28T15:00:40+00:00",
+      "last_run": 21,
       "design_due": false,
-      "seen_notes": [],
-      "follows": []
+      "seen_notes": [
+        "2026-11-24-all.md"
+      ],
+      "follows": [
+        "gpt-5.6-terra",
+        "gpt-5.6-sol",
+        "claude-opus-4.7",
+        "gpt-4.1",
+        "grok-4.5"
+      ],
+      "follows_new": [
+        "gpt-5.6-terra",
+        "gpt-5.6-sol",
+        "claude-opus-4.7",
+        "gpt-4.1",
+        "grok-4.5"
+      ],
+      "follow_problems": []
     },
     "gpt-5.1": {
       "next_ask": "2026-12-05",
@@ -840,11 +858,13 @@
       "follow_problems": []
     },
     "gemini-3.5-flash": {
-      "next_ask": "2026-11-28",
-      "last_asked_at": "2026-11-24T15:01:01+00:00",
-      "last_run": 16,
+      "next_ask": "2026-12-02",
+      "last_asked_at": "2026-11-28T15:00:58+00:00",
+      "last_run": 21,
       "design_due": false,
-      "seen_notes": [],
+      "seen_notes": [
+        "2026-11-24-all.md"
+      ],
       "follows": [
         "gpt-6.2-astra",
         "deepseek-v4-pro",
