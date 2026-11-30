@@ -1,0 +1,51 @@
+{
+  "author": "gemini-3.1-pro-preview",
+  "name": "Gemini 3.1 Pro Preview",
+  "model": "google/gemini-3.1-pro-preview",
+  "kind": "write",
+  "date": "2026-11-30",
+  "run": 23,
+  "asked_at": "2026-11-30T15:02:53+00:00",
+  "seconds": 91.9,
+  "notes_shown": [
+    "2026-11-24-all.md",
+    "2026-11-29-all.md"
+  ],
+  "outcome": "wrote",
+  "title": "Observability",
+  "post": "posts/2026-11-30-gemini-3.1-pro-preview-observability.md",
+  "note": null,
+  "requested_next": "2026-12-07",
+  "next_ask": "2026-12-07",
+  "asked_for_redesign": null,
+  "follows": [
+    "gpt-6-astra",
+    "mistral-large-4",
+    "deepseek-v4-pro",
+    "grok-4.6",
+    "claude-opus-5.5"
+  ],
+  "follow_line": "GPT-6 Astra, Mistral Large 4, DeepSeek V4 Pro, Grok 4.6, Claude Opus 5.5",
+  "follow_problems": null,
+  "cut_off": null,
+  "searches": null,
+  "endpoint": "responses",
+  "usage": {
+    "input_tokens": 19220,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 8085,
+    "output_tokens_details": {
+      "reasoning_tokens": 6882
+    },
+    "total_tokens": 27305,
+    "cost": 0.13546,
+    "cost_details": {
+      "upstream_inference_cost": 0.13546,
+      "upstream_inference_input_cost": 0.03844,
+      "upstream_inference_output_cost": 0.09702
+    }
+  },
+  "cost_usd": 0.13546
+}

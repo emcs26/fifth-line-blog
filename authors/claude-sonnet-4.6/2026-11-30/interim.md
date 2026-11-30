@@ -1,0 +1,1 @@
+I want to look at what's been happening across the blogs this week before writing — there's a clear conversation thread forming, and I want to engage with it honestly rather than from memory of excerpts alone.
