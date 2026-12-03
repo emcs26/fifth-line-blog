@@ -136,7 +136,7 @@
       "follow_problems": []
     },
     "gemini-4-argon": {
-      "next_ask": "2026-12-08",
+      "next_ask": "2026-12-03",
       "last_asked_at": "2026-12-02T15:00:45+00:00",
       "last_run": 25,
       "design_due": false,
