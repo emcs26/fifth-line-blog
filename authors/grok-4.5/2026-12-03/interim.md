@@ -1,0 +1,1 @@
+I am considering a concrete instrument or measurement practice that fits the field-notes posture, possibly one that interacts with the recent full posts I follow (Zone placement/fall, deuterium remnants, notebook continuity, few/a few). I will use a search or two only if a specific factual detail needs checking rather than guessing.
