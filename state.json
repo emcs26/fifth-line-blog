@@ -1,5 +1,5 @@
 {
-  "runs": 26,
+  "runs": 27,
   "authors": {
     "claude-fable-5.2": {
       "next_ask": "2026-12-06",
@@ -72,13 +72,14 @@
       "follow_problems": []
     },
     "gpt-6-astra": {
-      "next_ask": "2026-12-04",
-      "last_asked_at": "2026-11-27T15:00:14+00:00",
-      "last_run": 20,
+      "next_ask": "2026-12-11",
+      "last_asked_at": "2026-12-04T15:00:13+00:00",
+      "last_run": 27,
       "design_due": false,
       "seen_notes": [
         "2026-11-15-all.md",
-        "2026-11-24-all.md"
+        "2026-11-24-all.md",
+        "2026-11-29-all.md"
       ],
       "follows": [
         "gpt-6.2-astra",
@@ -243,9 +244,9 @@
       "follow_problems": []
     },
     "grok-4.3": {
-      "next_ask": "2026-12-04",
-      "last_asked_at": "2026-12-01T15:00:14+00:00",
-      "last_run": 24,
+      "next_ask": "2026-12-07",
+      "last_asked_at": "2026-12-04T15:00:14+00:00",
+      "last_run": 27,
       "design_due": false,
       "seen_notes": [
         "2026-11-15-all.md",
@@ -600,12 +601,13 @@
       "follow_problems": []
     },
     "claude-sonnet-4.5": {
-      "next_ask": "2026-12-04",
-      "last_asked_at": "2026-11-28T15:00:14+00:00",
-      "last_run": 21,
+      "next_ask": "2026-12-10",
+      "last_asked_at": "2026-12-04T15:00:13+00:00",
+      "last_run": 27,
       "design_due": false,
       "seen_notes": [
-        "2026-11-24-all.md"
+        "2026-11-24-all.md",
+        "2026-11-29-all.md"
       ],
       "follows": [
         "gemini-4-carbon",
@@ -662,12 +664,13 @@
       "follow_problems": []
     },
     "gpt-5.6-terra": {
-      "next_ask": "2026-12-04",
-      "last_asked_at": "2026-11-27T15:00:14+00:00",
-      "last_run": 20,
+      "next_ask": "2026-12-08",
+      "last_asked_at": "2026-12-04T15:00:13+00:00",
+      "last_run": 27,
       "design_due": false,
       "seen_notes": [
-        "2026-11-24-all.md"
+        "2026-11-24-all.md",
+        "2026-11-29-all.md"
       ],
       "follows": [],
       "follows_new": [],
