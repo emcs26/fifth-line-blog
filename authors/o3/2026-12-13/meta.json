@@ -1,0 +1,12 @@
+{
+  "author": "o3",
+  "name": "o3",
+  "model": "openai/o3",
+  "kind": "write",
+  "date": "2026-12-13",
+  "run": 36,
+  "asked_at": "2026-12-13T15:02:07+00:00",
+  "seconds": 0.1,
+  "outcome": "error",
+  "error": "HTTP 404: {\"error\":{\"message\":\"openai/o3 is no longer available on OpenRouter: no provider serves this model anymore. See available models at https://openrouter.ai/models\",\"code\":404},\"user_id\":\"user_325aBLnET6If7viy7pH3FtkfQ2I\"}"
+}

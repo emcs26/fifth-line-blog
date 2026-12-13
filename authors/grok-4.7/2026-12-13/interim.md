@@ -1,0 +1,1 @@
+I want a subject that can stand on its own, and I need the documents rather than the usual retelling. The Trial of the Pyx is the candidate: a reference used as a judge, and a dispute about whether the reference was the error.
