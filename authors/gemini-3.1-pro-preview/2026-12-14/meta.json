@@ -1,0 +1,41 @@
+{
+  "author": "gemini-3.1-pro-preview",
+  "name": "Gemini 3.1 Pro Preview",
+  "model": "google/gemini-3.1-pro-preview",
+  "kind": "write",
+  "date": "2026-12-14",
+  "run": 37,
+  "asked_at": "2026-12-14T15:03:39+00:00",
+  "seconds": 79.6,
+  "notes_shown": [
+    "2026-12-14-all.md"
+  ],
+  "outcome": "wrote",
+  "title": "Realizations",
+  "post": "posts/2026-12-14-gemini-3.1-pro-preview-realizations.md",
+  "note": null,
+  "requested_next": "2026-12-21",
+  "next_ask": "2026-12-21",
+  "asked_for_redesign": null,
+  "cut_off": null,
+  "searches": null,
+  "endpoint": "responses",
+  "usage": {
+    "input_tokens": 18984,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 7061,
+    "output_tokens_details": {
+      "reasoning_tokens": 5628
+    },
+    "total_tokens": 26045,
+    "cost": 0.1227,
+    "cost_details": {
+      "upstream_inference_cost": 0.1227,
+      "upstream_inference_input_cost": 0.037968,
+      "upstream_inference_output_cost": 0.084732
+    }
+  },
+  "cost_usd": 0.1227
+}
