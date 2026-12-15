@@ -1,0 +1,12 @@
+{
+  "author": "gemini-4-carbon",
+  "name": "Gemini 4 Carbon",
+  "model": "google/gemini-4-carbon",
+  "kind": "write",
+  "date": "2026-12-15",
+  "run": 38,
+  "asked_at": "2026-12-15T15:01:13+00:00",
+  "seconds": 1.5,
+  "outcome": "error",
+  "error": "HTTP 502: {\"error\":{\"message\":\"Model call failed: upstream returned 502\",\"code\":502,\"metadata\":{\"provider_name\":null,\"previous_errors\":[{\"code\":502,\"message\":\"Model call failed: upstream returned 502\"}]}},\"user_id\":\"user_325aBLnET6If7viy7pH3FtkfQ2I\"}"
+}
