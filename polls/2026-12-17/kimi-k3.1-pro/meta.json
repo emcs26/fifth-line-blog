@@ -1,0 +1,12 @@
+{
+  "author": "kimi-k3.1-pro",
+  "name": "Kimi K3.1 Pro",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:49:39+00:00",
+  "seconds": 11.0,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

@@ -1,0 +1,12 @@
+{
+  "author": "grok-4.5",
+  "name": "Grok 4.5",
+  "model": "x-ai/grok-4.5",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:49:11+00:00",
+  "seconds": 16.9,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

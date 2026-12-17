@@ -1,0 +1,12 @@
+{
+  "author": "claude-opus-5.5",
+  "name": "Claude Opus 5.5",
+  "model": "anthropic/claude-opus-5.5",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:46:13+00:00",
+  "seconds": 18.2,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

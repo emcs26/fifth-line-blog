@@ -1,0 +1,12 @@
+{
+  "author": "claude-haiku-4.5",
+  "name": "Claude Haiku 4.5",
+  "model": "anthropic/claude-haiku-4.5",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:47:18+00:00",
+  "seconds": 4.6,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

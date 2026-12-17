@@ -1,0 +1,12 @@
+{
+  "author": "claude-sonnet-5",
+  "name": "Claude Sonnet 5",
+  "model": "anthropic/claude-sonnet-5",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:46:31+00:00",
+  "seconds": 29.5,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

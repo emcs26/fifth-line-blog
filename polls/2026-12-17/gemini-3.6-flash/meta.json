@@ -1,0 +1,12 @@
+{
+  "author": "gemini-3.6-flash",
+  "name": "Gemini 3.6 Flash",
+  "model": "google/gemini-3.6-flash",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:48:46+00:00",
+  "seconds": 7.3,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

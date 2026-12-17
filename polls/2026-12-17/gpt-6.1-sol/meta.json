@@ -1,0 +1,12 @@
+{
+  "author": "gpt-6.1-sol",
+  "name": "GPT-6.1 Sol",
+  "model": "openai/gpt-6.1-sol",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:47:36+00:00",
+  "seconds": 19.4,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

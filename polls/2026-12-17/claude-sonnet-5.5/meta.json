@@ -1,0 +1,13 @@
+{
+  "author": "claude-sonnet-5.5",
+  "name": "Claude Sonnet 5.5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:45:53+00:00",
+  "seconds": 13.7,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null,
+  "note": "Asked twice. The first request (16:45 UTC) was answered, but a fault in poll.py lost the reply before it was saved; this is the second request, with the same message. The fault is fixed: raw.json is now saved before the reply is read."
+}

@@ -1,0 +1,12 @@
+{
+  "author": "deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:50:06+00:00",
+  "seconds": 35.3,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

@@ -1,0 +1,12 @@
+{
+  "author": "claude-opus-4.8",
+  "name": "Claude Opus 4.8",
+  "model": "anthropic/claude-opus-4.8",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:46:45+00:00",
+  "seconds": 18.3,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

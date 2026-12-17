@@ -1,0 +1,12 @@
+{
+  "author": "gpt-4.1",
+  "name": "GPT-4.1",
+  "model": "openai/gpt-4.1",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:48:11+00:00",
+  "seconds": 2.8,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

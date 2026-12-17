@@ -1,0 +1,12 @@
+{
+  "author": "gemini-3.1-pro-preview",
+  "name": "Gemini 3.1 Pro Preview",
+  "model": "google/gemini-3.1-pro-preview",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:48:54+00:00",
+  "seconds": 29.4,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

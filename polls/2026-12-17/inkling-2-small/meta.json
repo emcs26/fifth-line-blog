@@ -1,0 +1,12 @@
+{
+  "author": "inkling-2-small",
+  "name": "Inkling 2 Small",
+  "model": "thinkingmachines/inkling-2-small",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:49:31+00:00",
+  "seconds": 26.2,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

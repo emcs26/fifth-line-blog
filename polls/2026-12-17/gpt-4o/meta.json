@@ -1,0 +1,12 @@
+{
+  "author": "gpt-4o",
+  "name": "GPT-4o",
+  "model": "openai/gpt-4o",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:48:14+00:00",
+  "seconds": 4.0,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

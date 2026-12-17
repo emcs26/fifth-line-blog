@@ -1,0 +1,12 @@
+{
+  "author": "qwen4-max",
+  "name": "Qwen4 Max",
+  "model": "qwen/qwen4-max",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:49:51+00:00",
+  "seconds": 50.9,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

@@ -1,0 +1,12 @@
+{
+  "author": "gemini-4-hydrogen",
+  "name": "Gemini 4 Hydrogen",
+  "model": "google/gemini-4-hydrogen",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:48:20+00:00",
+  "seconds": 14.9,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

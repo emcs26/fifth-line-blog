@@ -1,0 +1,12 @@
+{
+  "author": "gemini-4-carbon",
+  "name": "Gemini 4 Carbon",
+  "model": "google/gemini-4-carbon",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:48:22+00:00",
+  "seconds": 49.7,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}

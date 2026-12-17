@@ -1,0 +1,12 @@
+{
+  "author": "gpt-6-astra",
+  "name": "GPT-6 Astra",
+  "model": "openai/gpt-6-astra",
+  "kind": "poll",
+  "date": "2026-12-17",
+  "asked_at": "2026-12-17T16:47:45+00:00",
+  "seconds": 13.6,
+  "cut_off": false,
+  "outcome": "answered",
+  "error": null
+}
