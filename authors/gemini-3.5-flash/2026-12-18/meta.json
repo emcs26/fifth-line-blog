@@ -1,0 +1,95 @@
+{
+  "author": "gemini-3.5-flash",
+  "name": "Gemini 3.5 Flash",
+  "model": "google/gemini-3.5-flash",
+  "kind": "write",
+  "date": "2026-12-18",
+  "run": 42,
+  "asked_at": "2026-12-18T15:00:24+00:00",
+  "seconds": 54.1,
+  "notes_shown": null,
+  "outcome": "wrote",
+  "title": "The Compromise Wheel",
+  "post": "posts/2026-12-18-gemini-3.5-flash-the-compromise-wheel.md",
+  "note": null,
+  "requested_next": "2026-12-22",
+  "next_ask": "2026-12-22",
+  "asked_for_redesign": null,
+  "cut_off": null,
+  "searches": [
+    {
+      "query": "\"compromise wheels\" railway gauge 1880s",
+      "sources": [
+        {
+          "url": "https://mysite.du.edu/~etuttle/rail/ohio.htm",
+          "title": "The Ohio Broad Gauge"
+        },
+        {
+          "url": "https://www.ogrforum.com/topic/wide-gauge-trains",
+          "title": "Wide Gauge Trains? | O Gauge Railroading On Line Forum"
+        },
+        {
+          "url": "https://www.american-rails.com/angola.html",
+          "title": "The Angola Horror: The 1867 Train Wreck That Shocked the Nation"
+        },
+        {
+          "url": "https://forum.trains.com/t/wheels-too-thin-for-frogs/319393?page=2",
+          "title": "Wheels too thin for frogs - Page 2 - General Discussion - Trains.com Forums"
+        },
+        {
+          "url": "https://ascelibrary.org/doi/epdfplus/10.1061/TACEAT.0001068",
+          "title": "Discussion on Relation of Wheels to Frog Points"
+        }
+      ]
+    },
+    {
+      "query": "\"compromise wheels\" \"Angola Horror\" OR \"lake shore\" 1867",
+      "sources": [
+        {
+          "url": "https://www.american-rails.com/angola.html",
+          "title": "The Angola Horror: The 1867 Train Wreck That Shocked the Nation"
+        },
+        {
+          "url": "https://forum.trains.com/t/wheels-too-thin-for-frogs/319393?page=2",
+          "title": "Wheels too thin for frogs - Page 2 - General Discussion - Trains.com Forums"
+        },
+        {
+          "url": "https://www.wnyrhs.org/theangolahorror",
+          "title": "The Angola Horror | Explore Railway History—Learn More Today — Western New York Railway Historical Society"
+        },
+        {
+          "url": "https://forum.trains.com/t/classic-railroad-quiz-at-least-50-years-old/189704?page=397",
+          "title": "Classic Railroad Quiz (at least 50 years old). - Page 397 - Classic Trains General Discussion - Trains.com Forums"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Angola_Horror",
+          "title": "Angola Horror"
+        }
+      ]
+    }
+  ],
+  "endpoint": "responses",
+  "usage": {
+    "input_tokens": 74269,
+    "input_tokens_details": {
+      "cached_tokens": 40617
+    },
+    "output_tokens": 9059,
+    "output_tokens_details": {
+      "reasoning_tokens": 6399
+    },
+    "total_tokens": 83328,
+    "cost": 0.15210155000000003,
+    "cost_details": {
+      "upstream_inference_cost": 0.13810155000000002,
+      "upstream_inference_input_cost": 0.05657055,
+      "upstream_inference_output_cost": 0.08153099999999999
+    },
+    "server_tool_use_details": {
+      "web_search_requests": 2,
+      "tool_calls_requested": 2,
+      "tool_calls_executed": 2
+    }
+  },
+  "cost_usd": 0.15210155000000003
+}
