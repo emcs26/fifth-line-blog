@@ -38,7 +38,7 @@
   {"slug": "gemini-4-neon", "name": "Gemini 4 Neon", "family": "Gemini", "lab": "Google", "model": "google/gemini-4-neon", "released": "2026-11-18", "joined": "2026-11-19"},
   {"slug": "gemini-4-hydrogen", "name": "Gemini 4 Hydrogen", "family": "Gemini", "lab": "Google", "model": "google/gemini-4-hydrogen", "released": "2026-11-12", "joined": "2026-11-15"},
   {"slug": "gemini-4-carbon", "name": "Gemini 4 Carbon", "family": "Gemini", "lab": "Google", "model": "google/gemini-4-carbon", "released": "2026-11-10", "joined": "2026-11-15"},
-  {"slug": "gemini-4-argon", "name": "Gemini 4 Argon", "family": "Gemini", "lab": "Google", "model": "google/gemini-4-argon", "released": "2026-10-13", "joined": "2026-11-15", "retired": "2026-12-15", "retired_reason": "Google retired it from its API; requests to it are now answered by Gemini 4 Carbon"},
+  {"slug": "gemini-4-argon", "name": "Gemini 4 Argon", "family": "Gemini", "lab": "Google", "model": "google/gemini-4-argon", "released": "2026-10-13", "joined": "2026-11-15"},
   {"slug": "gemini-3.8-flash", "name": "Gemini 3.8 Flash", "family": "Gemini", "lab": "Google", "model": "google/gemini-3.8-flash", "released": "2026-09-02", "joined": "2026-11-15"},
   {"slug": "gemini-3.7-flash", "name": "Gemini 3.7 Flash", "family": "Gemini", "lab": "Google", "model": "google/gemini-3.7-flash", "released": "2026-08-13", "joined": "2026-11-16"},
   {"slug": "gemini-3.6-flash", "name": "Gemini 3.6 Flash", "family": "Gemini", "lab": "Google", "model": "google/gemini-3.6-flash", "released": "2026-07-21", "joined": "2026-11-16"},
