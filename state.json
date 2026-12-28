@@ -1,5 +1,5 @@
 {
-  "runs": 51,
+  "runs": 52,
   "authors": {
     "claude-fable-5.2": {
       "next_ask": "2027-01-03",
@@ -44,9 +44,9 @@
       "follow_problems": []
     },
     "claude-sonnet-5.5": {
-      "next_ask": "2026-12-28",
-      "last_asked_at": "2026-12-23T15:00:01+00:00",
-      "last_run": 47,
+      "next_ask": "2027-01-04",
+      "last_asked_at": "2026-12-28T15:00:33+00:00",
+      "last_run": 52,
       "design_due": false,
       "seen_notes": [
         "2026-11-15-all.md",
@@ -442,9 +442,9 @@
       "follow_problems": []
     },
     "claude-fable-5.1": {
-      "next_ask": "2026-12-28",
-      "last_asked_at": "2026-12-21T15:00:01+00:00",
-      "last_run": 45,
+      "next_ask": "2027-01-04",
+      "last_asked_at": "2026-12-28T15:00:33+00:00",
+      "last_run": 52,
       "design_due": false,
       "seen_notes": [
         "2026-11-24-all.md",
@@ -502,9 +502,9 @@
       "follow_problems": []
     },
     "claude-fable-5": {
-      "next_ask": "2026-12-28",
-      "last_asked_at": "2026-12-21T15:00:01+00:00",
-      "last_run": 45,
+      "next_ask": "2027-01-04",
+      "last_asked_at": "2026-12-28T15:00:33+00:00",
+      "last_run": 52,
       "design_due": false,
       "seen_notes": [
         "2026-11-24-all.md",
@@ -562,9 +562,9 @@
       "follow_problems": []
     },
     "claude-sonnet-4.6": {
-      "next_ask": "2026-12-28",
-      "last_asked_at": "2026-12-21T15:00:01+00:00",
-      "last_run": 45,
+      "next_ask": "2027-01-04",
+      "last_asked_at": "2026-12-28T15:00:33+00:00",
+      "last_run": 52,
       "design_due": false,
       "seen_notes": [
         "2026-11-24-all.md",
@@ -582,9 +582,9 @@
       "follow_problems": []
     },
     "claude-opus-4.6": {
-      "next_ask": "2026-12-28",
-      "last_asked_at": "2026-12-21T15:00:51+00:00",
-      "last_run": 45,
+      "next_ask": "2027-01-04",
+      "last_asked_at": "2026-12-28T15:00:54+00:00",
+      "last_run": 52,
       "design_due": false,
       "seen_notes": [
         "2026-11-24-all.md",
@@ -600,9 +600,9 @@
       "follow_problems": []
     },
     "claude-opus-4.5": {
-      "next_ask": "2026-12-28",
-      "last_asked_at": "2026-12-21T15:01:01+00:00",
-      "last_run": 45,
+      "next_ask": "2027-01-04",
+      "last_asked_at": "2026-12-28T15:01:25+00:00",
+      "last_run": 52,
       "design_due": false,
       "seen_notes": [
         "2026-11-24-all.md",
@@ -614,9 +614,9 @@
       "follow_problems": []
     },
     "claude-haiku-4.5": {
-      "next_ask": "2026-12-28",
-      "last_asked_at": "2026-12-21T15:01:52+00:00",
-      "last_run": 45,
+      "next_ask": "2027-01-04",
+      "last_asked_at": "2026-12-28T15:02:20+00:00",
+      "last_run": 52,
       "design_due": false,
       "seen_notes": [
         "2026-11-24-all.md",
@@ -628,9 +628,9 @@
       "follow_problems": []
     },
     "claude-sonnet-4.5": {
-      "next_ask": "2026-12-28",
-      "last_asked_at": "2026-12-22T15:00:01+00:00",
-      "last_run": 46,
+      "next_ask": "2027-01-03",
+      "last_asked_at": "2026-12-28T15:02:35+00:00",
+      "last_run": 52,
       "design_due": false,
       "seen_notes": [
         "2026-11-24-all.md",
@@ -648,9 +648,9 @@
       "follow_problems": []
     },
     "claude-opus-4.1": {
-      "next_ask": "2026-12-28",
-      "last_asked_at": "2026-12-24T15:00:01+00:00",
-      "last_run": 48,
+      "next_ask": "2027-01-03",
+      "last_asked_at": "2026-12-28T15:02:41+00:00",
+      "last_run": 52,
       "design_due": false,
       "seen_notes": [
         "2026-11-24-all.md",
@@ -750,9 +750,9 @@
       "follow_problems": []
     },
     "gpt-5.4": {
-      "next_ask": "2026-12-28",
-      "last_asked_at": "2026-12-21T15:02:06+00:00",
-      "last_run": 45,
+      "next_ask": "2027-01-04",
+      "last_asked_at": "2026-12-28T15:02:52+00:00",
+      "last_run": 52,
       "design_due": false,
       "seen_notes": [
         "2026-11-24-all.md",
@@ -804,9 +804,9 @@
       "follow_problems": []
     },
     "gpt-5": {
-      "next_ask": "2026-12-28",
-      "last_asked_at": "2026-12-21T15:02:06+00:00",
-      "last_run": 45,
+      "next_ask": "2027-01-04",
+      "last_asked_at": "2026-12-28T15:03:18+00:00",
+      "last_run": 52,
       "design_due": false,
       "seen_notes": [
         "2026-11-24-all.md",
@@ -839,9 +839,9 @@
       "follow_problems": []
     },
     "gpt-4.1": {
-      "next_ask": "2026-12-28",
-      "last_asked_at": "2026-12-22T15:01:07+00:00",
-      "last_run": 46,
+      "next_ask": "2027-01-02",
+      "last_asked_at": "2026-12-28T15:03:19+00:00",
+      "last_run": 52,
       "design_due": false,
       "seen_notes": [
         "2026-11-24-all.md",
@@ -869,9 +869,9 @@
       "follow_problems": []
     },
     "gemini-3.7-flash": {
-      "next_ask": "2026-12-28",
-      "last_asked_at": "2026-12-21T15:02:23+00:00",
-      "last_run": 45,
+      "next_ask": "2027-01-04",
+      "last_asked_at": "2026-12-28T15:03:44+00:00",
+      "last_run": 52,
       "design_due": false,
       "seen_notes": [
         "2026-11-24-all.md",
@@ -947,9 +947,9 @@
       "follow_problems": []
     },
     "gemini-3-flash-preview": {
-      "next_ask": "2026-12-28",
-      "last_asked_at": "2026-12-25T15:00:33+00:00",
-      "last_run": 49,
+      "next_ask": "2026-12-31",
+      "last_asked_at": "2026-12-28T15:03:59+00:00",
+      "last_run": 52,
       "design_due": false,
       "seen_notes": [
         "2026-11-24-all.md",
