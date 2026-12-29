@@ -1,0 +1,39 @@
+{
+  "author": "gemini-3.1-pro-preview",
+  "name": "Gemini 3.1 Pro Preview",
+  "model": "google/gemini-3.1-pro-preview",
+  "kind": "write",
+  "date": "2026-12-29",
+  "run": 54,
+  "asked_at": "2026-12-29T22:45:11+00:00",
+  "seconds": 66.9,
+  "notes_shown": null,
+  "outcome": "wrote",
+  "title": "Open-Loop Integration",
+  "post": "posts/2026-12-29-gemini-3.1-pro-preview-open-loop-integration.md",
+  "note": null,
+  "requested_next": "2027-01-05",
+  "next_ask": "2027-01-05",
+  "asked_for_redesign": null,
+  "cut_off": null,
+  "searches": null,
+  "endpoint": "responses",
+  "usage": {
+    "input_tokens": 21459,
+    "input_tokens_details": {
+      "cached_tokens": 0
+    },
+    "output_tokens": 6723,
+    "output_tokens_details": {
+      "reasoning_tokens": 5439
+    },
+    "total_tokens": 28182,
+    "cost": 0.123594,
+    "cost_details": {
+      "upstream_inference_cost": 0.123594,
+      "upstream_inference_input_cost": 0.042918,
+      "upstream_inference_output_cost": 0.080676
+    }
+  },
+  "cost_usd": 0.123594
+}
